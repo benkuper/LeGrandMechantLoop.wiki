@@ -74,7 +74,7 @@ Le menu de réglages des préférences liées au projet est accessible via **(Me
 - **Save layout in file** : Si coché, le **Layout** du projet est sauvegardé dans le projet.
 - **Unlock only once** : si coché, le mot de passe d’accès pour le **Dashboard** n’est demandé qu’une fois par session.
 
-<h3 id="dashboard" Dashboard Settings </h3>
+<h3 id="dashboard">Dashboard Settings </h3>
 
 - **Show Dashboard on startup** : Affiche le **Dashboard** au démarrage de la session
 - **Click to select an element** : sélection du **Dashboard** qui s’affiche au démarrage, cette option n’est disponible que si la première option **[Show Dashboard on startup]** est activée.
@@ -87,6 +87,7 @@ Le menu de réglages des préférences liées au projet est accessible via **(Me
 Permet de créer des valeurs de **Range** prédéfinis. On peut ensuite les appliquer à différents paramètres en faisant **(clique droit → set range).** 
 
 Des valeurs sont implémentées par défaut (0 :1 ; -1 :1 ; 0 : 180 ; -180 : 180 ; 0 : 360), l’onglet **Custom définition** permet d’ajouter des valeurs personnalisés à cette liste, pour le projet.
+<br>
 <img width="316" alt="custom settings" src="https://user-images.githubusercontent.com/61836797/175037351-b72b18dd-99e4-4111-9112-bd0f6b23fdb8.png">
 
 

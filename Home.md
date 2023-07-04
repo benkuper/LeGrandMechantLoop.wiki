@@ -2,8 +2,6 @@
 
 <h2 id=philosophie> Philosophie</h2>
 
-Source: https://prograide.com/pregunta/5868/comment-creer-un-lien-vers-une-ancre-nommee-dans-multimarkdown
-
 **Le Grand Méchant Loop** (**LGML**) est un logiciel musical dédié au Live Looping et au mixage sonore en direct. 
 Créé pour les spectacles de la [[Compagnie Organic Orchestra](https://organic-orchestra.com/)](https://organic-orchestra.com/) , c’est un moteur audio léger,  multi-plateforme et libre, basé sur le framework en C++ : [[Juce](https://www.juce.com/)](https://www.juce.com/). 
 

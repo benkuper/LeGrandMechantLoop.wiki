@@ -3,10 +3,10 @@
 <h2 id=philosophie> Philosophie</h2>
 
 **Le Grand Méchant Loop** (**LGML**) est un logiciel musical dédié au Live Looping et au mixage sonore en direct. 
-Créé pour les spectacles de la [Compagnie Organic Orchestra(https://organic-orchestra.com/)] , c’est un moteur audio léger,  multi-plateforme et libre, basé sur le framework en C++ : [Juce(https://www.juce.com/)](https://www.juce.com/). 
+Créé pour les spectacles de la [[Compagnie Organic Orchestra](https://organic-orchestra.com/)] , c’est un moteur audio léger,  multi-plateforme et libre, basé sur le framework en C++ : [Juce(https://www.juce.com/)](https://www.juce.com/).
 
 <h2 id=specifications> Spécifications </h2>
-
+s
 Le logiciel à été créé avec la volonté d’être le plus ouvert possible en respectant certaines contraintes : 
 
 - Basse latence
